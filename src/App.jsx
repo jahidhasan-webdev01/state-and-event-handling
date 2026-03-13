@@ -1,11 +1,13 @@
 import './App.css'
-import Task1 from './Task1'
+import StateAndConditionalRendering from './StateAndConditionalRendering'
+import StateAndEventHandling from './StateAndEventHandling'
 
 function App() {
 
   return (
     <>
-      <Task1></Task1>
+      <StateAndEventHandling></StateAndEventHandling>
+      <StateAndConditionalRendering></StateAndConditionalRendering>
     </>
   )
 }

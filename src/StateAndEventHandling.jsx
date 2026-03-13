@@ -1,6 +1,6 @@
 import { useState } from "react"
 
-export default function Task1() {
+export default function StateAndEventHandling() {
     const [count, setCount] = useState(0)
 
     const handleIncrease = () => {
