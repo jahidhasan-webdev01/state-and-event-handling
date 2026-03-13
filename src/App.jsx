@@ -1,10 +1,11 @@
 import './App.css'
+import Task1 from './Task1'
 
 function App() {
 
   return (
     <>
-      <h1>Hello React</h1>
+      <Task1></Task1>
     </>
   )
 }
